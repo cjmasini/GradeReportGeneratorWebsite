@@ -1,0 +1,54 @@
+# Helper / System files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+env/
+venv/
+lib/
+bin/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build / Dist
+build/
+dist/
+build-py/
+pydist/
+dist/win-unpacked/
+
+# App Specific User Data & Settings
+user.settings
+user.settings.json
+config.json
+.env
+
+# User Uploads & Generated Content
+user_assets/
+assets/logos/user_logos/
+*.docx
+*.pdf
+*.xlsx
+*.csv
+
+# Temporary files
+tmp/
+temp/

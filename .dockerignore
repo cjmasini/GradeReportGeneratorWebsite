@@ -1,0 +1,10 @@
+build-py/
+pydist/
+__pycache__/
+*.pyc
+.git/
+README.md
+package.json
+*.spec
+user_assets/
+user.settings

@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./user_assets:/app/user_assets
+      - ./user.settings:/app/user.settings
+    environment:
+      - FLASK_ENV=production
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./assets:/app/assets:ro
+      - ./index.html:/app/index.html:ro
+      - ./src:/app/src:ro
+    depends_on:
+      - web
